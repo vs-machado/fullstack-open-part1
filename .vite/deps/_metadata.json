@@ -1,0 +1,15 @@
+{
+  "hash": "7468e0ed",
+  "configHash": "b7fab530",
+  "lockfileHash": "72c927e1",
+  "browserHash": "3fecf612",
+  "optimized": {
+    "react-dom/client": {
+      "src": "../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "6e3a2c3f",
+      "needsInterop": true
+    }
+  },
+  "chunks": {}
+}
